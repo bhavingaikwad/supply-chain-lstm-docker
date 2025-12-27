@@ -1,0 +1,24 @@
+# 1. Virtual Environment (Huge folder, do not upload)
+venv/
+env/
+
+# 2. Bytecode (Auto-generated "junk" files)
+__pycache__/
+*.pyc
+
+# 3. Data (We upload the scripts to generate it, not the raw CSVs themselves)
+data/raw/
+data/processed/
+# Exception: Keep the folder structure, just ignore files inside
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# 4. Local Database
+*.db
+*.sqlite3
+
+# 5. Mac System Files
+.DS_Store
+
+# 6. Models (Optional: If model is >100MB, ignore it. Yours is small, so we can keep it, or ignore to force retraining)
+# models/
